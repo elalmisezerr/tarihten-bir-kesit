@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tarihten Bir Kesit — Otomasyon</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { font: 16px/1.65 system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+         max-width: 46rem; margin: 0 auto; padding: 2.5rem 1.25rem 5rem; }
+  h1 { font-size: 1.7rem; line-height: 1.25; margin-bottom: .25rem; }
+  .sub { color: #666; margin-top: 0; }
+  h2 { font-size: 1.1rem; margin-top: 2rem; }
+  ul { padding-left: 1.2rem; }
+  footer { margin-top: 3rem; font-size: .85rem; color: #666; border-top: 1px solid #ddd; padding-top: 1rem; }
+  @media (prefers-color-scheme: dark) { .sub, footer { color: #a0a0a0; } footer { border-color: #333; } }
+</style>
+</head>
+<body>
+  <h1>Tarihten Bir Kesit — Video Otomasyonu</h1>
+  <p class="sub">Kişisel, tek kullanıcılı bir araç. Ticari bir hizmet değildir.</p>
+
+  <h2>Bu uygulama ne yapar?</h2>
+  <p>
+    "Tarihten Bir Kesit" YouTube kanalı için kısa tarih videoları üreten kişisel bir otomasyon
+    aracıdır. Araç, kendi sunucumuzda video üretir ve ürettiği videoyu
+    <strong>yalnızca kanal sahibinin kendi YouTube hesabına</strong> yükler.
+  </p>
+  <ul>
+    <li>Google hesabı erişimi istenir, çünkü YouTube Data API v3 üzerinden video yüklemek gerekir.</li>
+    <li>Tek kullanılan yetki kapsamı: <code>youtube.upload</code> (video yükleme).</li>
+    <li>Üçüncü kişilerin YouTube hesaplarına erişilmez; başka bir kullanıcı verisi okunmaz.</li>
+  </ul>
+
+  <h2>Nasıl çalışır?</h2>
+  <p>
+    Zamanlanmış bir görev günde bir kez çalışır: konu seçilir, seslendirme ve görseller üretilir,
+    video birleştirilir ve kanala yüklenir. Yükleme sırasında başlık, açıklama ve etiketler
+    otomatik olarak hazırlanır.
+  </p>
+
+  <h2>Gizlilik</h2>
+  <p>
+    Uygulamanın hangi verileri işlediği <a href="./privacy.html">Gizlilik Politikası</a> sayfasında
+    açıklanmıştır. Özetle: hiçbir kullanıcı verisi toplanmaz, saklanmaz veya üçüncü taraflarla
+    paylaşılmaz.
+  </p>
+
+  <h2>İletişim</h2>
+  <p>Sorular için: <a href="mailto:sezer12367.el@gmail.com">sezer12367.el@gmail.com</a></p>
+
+  <footer>
+    Bu sayfa, Google OAuth uygulaması için uygulama ana sayfası olarak yayınlanmıştır.
+    Son güncelleme: 5 Aralık 2026.
+  </footer>
+</body>
+</html>

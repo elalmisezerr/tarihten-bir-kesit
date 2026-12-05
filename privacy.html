@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gizlilik Politikası — Tarihten Bir Kesit Otomasyonu</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { font: 16px/1.65 system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+         max-width: 46rem; margin: 0 auto; padding: 2.5rem 1.25rem 5rem; }
+  h1 { font-size: 1.6rem; line-height: 1.3; margin-bottom: .25rem; }
+  .sub { color: #666; margin-top: 0; }
+  h2 { font-size: 1.05rem; margin-top: 2rem; }
+  code { background: rgba(127,127,127,.15); padding: .1em .35em; border-radius: 4px; }
+  footer { margin-top: 3rem; font-size: .85rem; color: #666; border-top: 1px solid #ddd; padding-top: 1rem; }
+  @media (prefers-color-scheme: dark) { .sub, footer { color: #a0a0a0; } footer { border-color: #333; } }
+</style>
+</head>
+<body>
+  <h1>Gizlilik Politikası</h1>
+  <p class="sub">Tarihten Bir Kesit — video otomasyon aracı · Son güncelleme: 5 Aralık 2026</p>
+
+  <h2>1. Kapsam</h2>
+  <p>
+    Bu politika, kişisel YouTube kanalı "Tarihten Bir Kesit" için geliştirilen tek kullanıcılı
+    otomasyon aracını kapsar. Araç herkese açık bir hizmet olarak sunulmaz; yalnızca kanal
+    sahibi tarafından kullanılır.
+  </p>
+
+  <h2>2. Hangi Google verilerine erişilir?</h2>
+  <ul>
+    <li><code>https://www.googleapis.com/auth/youtube.upload</code> — üretilen videoyu kanal sahibinin
+        kendi YouTube kanalına yüklemek için.</li>
+  </ul>
+  <p>
+    Bu kapsam dışında hiçbir Google verisi (e-posta, kişiler, Drive, izleme geçmişi vb.) okunmaz,
+    istenmez veya işlenmez.
+  </p>
+
+  <h2>3. Verilerin saklanması</h2>
+  <ul>
+    <li>Google yetkilendirmesinden gelen <strong>refresh token</strong>, yalnızca kanal sahibinin
+        kendi sunucusunda, dosya izinleri kısıtlı bir dosyada (<code>youtube_oauth.json</code>) saklanır.</li>
+    <li>Token hiçbir üçüncü tarafa aktarılmaz, satılmaz ve reklam amacıyla kullanılmaz.</li>
+    <li>Üretilen videolar ve üst veriler (başlık, açıklama) yalnızca kanal sahibinin kendi
+        sunucusunda ve YouTube kanalında bulunur.</li>
+    <li>Son kullanıcıya ait hiçbir kişisel veri toplanmaz; çerez, analitik veya izleme aracı yoktur.</li>
+  </ul>
+
+  <h2>4. Üçüncü taraf hizmetler</h2>
+  <p>
+    Video üretiminde telifsiz stok görseller (ör. Pixabay) ve metin/ses üretimi için yapay zekâ
+    servisleri kullanılabilir. Bu servislere yalnızca video konusu gibi genel içerik bilgileri
+    gönderilir; kullanıcı hesabı bilgisi veya OAuth token'ı gönderilmez.
+  </p>
+
+  <h2>5. Verilerin silinmesi</h2>
+  <p>
+    Kanal sahibi <a href="https://myaccount.google.com/permissions">Google Hesap izinleri</a>
+    sayfasından uygulamanın erişimini istediği an kaldırabilir. Erişim kaldırıldığında saklanan
+    refresh token geçersiz olur; sunucudaki kopyası da silinir.
+  </p>
+
+  <h2>6. Google API Hizmetleri Kullanıcı Verileri Politikası</h2>
+  <p>
+    Uygulama, Google API Hizmetleri Kullanıcı Verileri Politikası'na (Google API Services User Data
+    Policy) uyar; sınırlı kullanım (Limited Use) gerekliliklerine uygun davranır.
+  </p>
+
+  <h2>7. İletişim</h2>
+  <p>Sorular ve talepler için: <a href="mailto:sezer12367.el@gmail.com">sezer12367.el@gmail.com</a></p>
+
+  <footer>
+    <a href="./index.html">Ana sayfa</a> · Bu politika, Google OAuth uygulaması için gizlilik
+    politikası bağlantısı olarak yayınlanmıştır.
+  </footer>
+</body>
+</html>
